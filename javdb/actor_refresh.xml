@@ -4,12 +4,25 @@
     <title>JA_VDB_Actor_Refresh</title>
     <link>https://javdb.com/</link>
     <description>JavDB 演員資料定期整理的執行回報</description>
-    <lastBuildDate>Wed, 02 Dec 2026 04:03:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 04:03:18 +0000</lastBuildDate>
     <image>
       <url>https://javdb.com/favicon-32x32.png</url>
       <title>JA_VDB_Actor_Refresh</title>
       <link>https://javdb.com/</link>
     </image>
+    <item>
+      <title>🟡 演員整理完成（過程有狀況）| 成功 3 位、沒處理到 2 位</title>
+      <link>https://javdb.com/</link>
+      <description><![CDATA[執行時間：2026-12-03 12:03 台北時間<br>
+合併模式：append_only<br>
+本次排入：5 位<br>
+檢查過、無須更新（3 位）：<a href="https://javdb.com/actors/gbbZ">七海蒂娜</a>、<a href="https://javdb.com/actors/M15A">佐佐波綾</a>、<a href="https://javdb.com/actors/BkVd">羽生亞梨沙</a><br>
+沒處理到，下次會再試（2 位）：<br>
+　<a href="https://javdb.com/actors/Nw7Dx">今井夏帆</a>：需要登入，本次放棄<br>
+　<a href="https://javdb.com/actors/X9ne">水野朝陽</a>：需要登入，本次放棄]]></description>
+      <guid isPermaLink="false">urn:javdb:actor-refresh:2026-12-03T04:03:06.659802+00:00</guid>
+      <pubDate>Thu, 03 Dec 2026 04:03:06 +0000</pubDate>
+    </item>
     <item>
       <title>🟢 演員整理正常 | 檢查 5 位，皆無須更新</title>
       <link>https://javdb.com/</link>
@@ -131,16 +144,6 @@
 　<a href="https://javdb.com/actors/YW7z">西田那津</a>：需要登入，本次放棄]]></description>
       <guid isPermaLink="false">urn:javdb:actor-refresh:2026-11-20T04:00:15.541896+00:00</guid>
       <pubDate>Fri, 20 Nov 2026 04:00:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>🟢 演員整理正常 | 檢查 5 位，皆無須更新</title>
-      <link>https://javdb.com/</link>
-      <description><![CDATA[執行時間：2026-11-19 12:00 台北時間<br>
-合併模式：append_only<br>
-本次排入：5 位<br>
-檢查過、無須更新（5 位）：<a href="https://javdb.com/actors/888O">小川桃果</a>、<a href="https://javdb.com/actors/MmKyJ">玉城夏帆</a>、<a href="https://javdb.com/actors/EnXJ">小倉由菜</a>、<a href="https://javdb.com/actors/RXbR">AIKA</a>、<a href="https://javdb.com/actors/pZae">竹内有紀</a>]]></description>
-      <guid isPermaLink="false">urn:javdb:actor-refresh:2026-11-19T04:00:16.165329+00:00</guid>
-      <pubDate>Thu, 19 Nov 2026 04:00:16 +0000</pubDate>
     </item>
   </channel>
 </rss>
