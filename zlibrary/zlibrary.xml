@@ -4,12 +4,31 @@
 <title>Z-Library</title>
 <link>https://tw.zlib.bz</link>
 <description>from 2025.03.29</description>
-<lastBuildDate>Thu, 03 Dec 2026 20:12:02 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 00:11:58 +0000</lastBuildDate>
 <image>
 <url>https://raw.githubusercontent.com/watchingeye2K/RSS/main/zlibrary/favicon.png</url>
 <title>Z-Library</title>
 <link>https://tw.zlib.bz</link>
 </image>
+<item>
+<title>🔴 08:03 2026.12.04｜執行異常：所有候補網域（共 2 組：https://tw.zlib.bz, https://zh.zlib.bz）都失敗</title>
+<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/s/?languages[]=traditional+chinese&languages[]=chinese&extensions[]=EPUB&order=date rel="noopener noreferrer" target="_blank" ><img src="https://raw.githubusercontent.com/watchingeye2K/RSS/main/zlibrary/favicon.png" alt="Z-Library" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;">檢查時間：2026-12-04 08:03:32（UTC+8）<br>
+【摘要】執行失敗（所有候補網域皆失敗）<br>
+<br>
+【候補網域測試紀錄】<br>
+✗ https://tw.zlib.bz → 失敗（（無額外診斷資訊））<br>
+✗ https://zh.zlib.bz → 失敗（（無額外診斷資訊））<br>
+<br>
+【嘗試紀錄】<br>
+（本次未進行任何抓取嘗試）<br>
+<br>
+【失敗原因】所有候補網域（共 2 組：https://tw.zlib.bz, https://zh.zlib.bz）都失敗<br>
+<br>
+【診斷】詳見上方【候補網域測試紀錄】</td></tr></table>]]></description>
+<link>https://tw.zlib.bz/s/?languages[]=traditional+chinese&amp;languages[]=chinese&amp;extensions[]=EPUB&amp;order=date</link>
+<guid isPermaLink="false">zlibrary-0d79336dc4b4a355</guid>
+<pubDate>Fri, 04 Dec 2026 00:03:33 +0000</pubDate>
+</item>
 <item>
 <title>🔴 04:03 2026.12.04｜執行異常：所有候補網域（共 2 組：https://tw.zlib.bz, https://zh.zlib.bz）都失敗</title>
 <description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/s/?languages[]=traditional+chinese&languages[]=chinese&extensions[]=EPUB&order=date rel="noopener noreferrer" target="_blank" ><img src="https://raw.githubusercontent.com/watchingeye2K/RSS/main/zlibrary/favicon.png" alt="Z-Library" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;">檢查時間：2026-12-04 04:03:35（UTC+8）<br>
@@ -7006,265 +7025,6 @@
 <link>https://tw.zlib.bz/book/VJkvDKBrEZ/%E5%B8%9D%E5%9B%BD%E5%9B%A2%E5%AE%A0%E5%87%A4%E5%87%B0%E5%A5%B6%E5%95%BE.html</link>
 <guid isPermaLink="false">zlibrary-3aecdaf56f7cdb03</guid>
 <pubDate>Fri, 20 Nov 2026 04:00:41 +0000</pubDate>
-</item>
-<item>
-<title>🟢 08:00 2026.11.20｜新增 35 本書籍</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/s/?languages[]=traditional+chinese&languages[]=chinese&extensions[]=EPUB&order=date rel="noopener noreferrer" target="_blank" ><img src="https://raw.githubusercontent.com/watchingeye2K/RSS/main/zlibrary/favicon.png" alt="Z-Library" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;">檢查時間：2026-11-20 08:00:40（UTC+8）<br>
-【摘要】新增 35 本書籍<br>
-<br>
-【候補網域測試紀錄】<br>
-✓ https://tw.zlib.bz → 成功<br>
-<br>
-【嘗試紀錄】<br>
-第1次 成功</td></tr></table>]]></description>
-<link>https://tw.zlib.bz/s/?languages[]=traditional+chinese&amp;languages[]=chinese&amp;extensions[]=EPUB&amp;order=date</link>
-<guid isPermaLink="false">zlibrary-c94170aec9a60f1b</guid>
-<pubDate>Fri, 20 Nov 2026 00:01:16 +0000</pubDate>
-</item>
-<item>
-<title>黑暗中的孩子</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/book/V1oMDnaqJA/%E9%BB%91%E6%9A%97%E4%B8%AD%E7%9A%84%E5%AD%A9%E5%AD%90.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/79e2de630efa008ab13cbcde7ee9e68037652a77c9bb80f62be50053ab0683b8.jpg" alt="黑暗中的孩子" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;">尖端出版社</div><div style="color: #007acc; font-style: italic;">舞城王太郎</div><div style="color: #888;">2006</div></td></tr></table>]]></description>
-<link>https://tw.zlib.bz/book/V1oMDnaqJA/%E9%BB%91%E6%9A%97%E4%B8%AD%E7%9A%84%E5%AD%A9%E5%AD%90.html</link>
-<guid isPermaLink="false">zlibrary-5ba84af112b35472</guid>
-<pubDate>Fri, 20 Nov 2026 00:01:15 +0000</pubDate>
-</item>
-<item>
-<title>宋诗钞:东皋诗钞</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/book/g18Zx7ZlJB/%E5%AE%8B%E8%AF%97%E9%92%9E%E4%B8%9C%E7%9A%8B%E8%AF%97%E9%92%9E.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/7100b315fbc5594cb70e82006db88be8d76ca0a60285b89126837a039f8e7e0b.jpg" alt="宋诗钞:东皋诗钞" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;"></div><div style="color: #007acc; font-style: italic;">戴敏</div><div style="color: #888;"></div></td></tr></table>]]></description>
-<link>https://tw.zlib.bz/book/g18Zx7ZlJB/%E5%AE%8B%E8%AF%97%E9%92%9E%E4%B8%9C%E7%9A%8B%E8%AF%97%E9%92%9E.html</link>
-<guid isPermaLink="false">zlibrary-454a6d8dd4b955a1</guid>
-<pubDate>Fri, 20 Nov 2026 00:01:14 +0000</pubDate>
-</item>
-<item>
-<title>宋诗钞:临川诗钞</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/book/6EOrBGrY1d/%E5%AE%8B%E8%AF%97%E9%92%9E%E4%B8%B4%E5%B7%9D%E8%AF%97%E9%92%9E.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/225cd786aed96c1b9183e4e618b05d2a2133a731cd30fae9195d4cda48c24a40.jpg" alt="宋诗钞:临川诗钞" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;"></div><div style="color: #007acc; font-style: italic;">王安石</div><div style="color: #888;"></div></td></tr></table>]]></description>
-<link>https://tw.zlib.bz/book/6EOrBGrY1d/%E5%AE%8B%E8%AF%97%E9%92%9E%E4%B8%B4%E5%B7%9D%E8%AF%97%E9%92%9E.html</link>
-<guid isPermaLink="false">zlibrary-853565ce722f43e5</guid>
-<pubDate>Fri, 20 Nov 2026 00:01:13 +0000</pubDate>
-</item>
-<item>
-<title>宋诗选粹一百首</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/book/yJaWBAP518/%E5%AE%8B%E8%AF%97%E9%80%89%E7%B2%B9%E4%B8%80%E7%99%BE%E9%A6%96.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/62b44982282b4fbb10f21500fc6fd9c072a86f6f0fbed8d3b8ff95f1ed754235.jpg" alt="宋诗选粹一百首" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;"></div><div style="color: #007acc; font-style: italic;">逸清</div><div style="color: #888;"></div></td></tr></table>]]></description>
-<link>https://tw.zlib.bz/book/yJaWBAP518/%E5%AE%8B%E8%AF%97%E9%80%89%E7%B2%B9%E4%B8%80%E7%99%BE%E9%A6%96.html</link>
-<guid isPermaLink="false">zlibrary-947e9a4284dc6259</guid>
-<pubDate>Fri, 20 Nov 2026 00:01:12 +0000</pubDate>
-</item>
-<item>
-<title>牯岭街少年杀人事件</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/book/e1LYBjv3E8/%E7%89%AF%E5%B2%AD%E8%A1%97%E5%B0%91%E5%B9%B4%E6%9D%80%E4%BA%BA%E4%BA%8B%E4%BB%B6.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/0a077550a240ca7a77cb21b62ceaa65458acd5a062490309bdb159e400e60e63.jpg" alt="牯岭街少年杀人事件" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;"></div><div style="color: #007acc; font-style: italic;">杨德昌</div><div style="color: #888;"></div></td></tr></table>]]></description>
-<link>https://tw.zlib.bz/book/e1LYBjv3E8/%E7%89%AF%E5%B2%AD%E8%A1%97%E5%B0%91%E5%B9%B4%E6%9D%80%E4%BA%BA%E4%BA%8B%E4%BB%B6.html</link>
-<guid isPermaLink="false">zlibrary-d196494522d8ab06</guid>
-<pubDate>Fri, 20 Nov 2026 00:01:11 +0000</pubDate>
-</item>
-<item>
-<title>宋诗三百首鉴赏辞典</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/book/W1DA0LmQEg/%E5%AE%8B%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96%E9%89%B4%E8%B5%8F%E8%BE%9E%E5%85%B8.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/f343416caa75331d3f82a4479147031e8c5bfdb43507b9ba27fb9f8f15ac49fc.jpg" alt="宋诗三百首鉴赏辞典" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;">上海辞书出版社</div><div style="color: #007acc; font-style: italic;">文学鉴赏辞典编纂中心</div><div style="color: #888;">2007</div></td></tr></table>]]></description>
-<link>https://tw.zlib.bz/book/W1DA0LmQEg/%E5%AE%8B%E8%AF%97%E4%B8%89%E7%99%BE%E9%A6%96%E9%89%B4%E8%B5%8F%E8%BE%9E%E5%85%B8.html</link>
-<guid isPermaLink="false">zlibrary-2f47da7f926e4d5e</guid>
-<pubDate>Fri, 20 Nov 2026 00:01:10 +0000</pubDate>
-</item>
-<item>
-<title>宋诗话考</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/book/BJZoBqXKwz/%E5%AE%8B%E8%AF%97%E8%AF%9D%E8%80%83.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/eed0f402c1c8ad8dc84e12d532ed5ba83f7d90dfbdcf4d9961d9339cd1e8d652.jpg" alt="宋诗话考" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;">复旦大学出版社</div><div style="color: #007acc; font-style: italic;">郭绍虞</div><div style="color: #888;">2014</div></td></tr></table>]]></description>
-<link>https://tw.zlib.bz/book/BJZoBqXKwz/%E5%AE%8B%E8%AF%97%E8%AF%9D%E8%80%83.html</link>
-<guid isPermaLink="false">zlibrary-0ba05e7e02247e4c</guid>
-<pubDate>Fri, 20 Nov 2026 00:01:09 +0000</pubDate>
-</item>
-<item>
-<title>三明治族的慢富筆記</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/book/mJdVZ2oz1x/%E4%B8%89%E6%98%8E%E6%B2%BB%E6%97%8F%E7%9A%84%E6%85%A2%E5%AF%8C%E7%AD%86%E8%A8%98.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/0834bf19583aaa937fd2abfd26c12a34f9e576dd76dac1e7793171eb0d751de9.jpg" alt="三明治族的慢富筆記" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;"></div><div style="color: #007acc; font-style: italic;">三明治先生</div><div style="color: #888;"></div></td></tr></table>]]></description>
-<link>https://tw.zlib.bz/book/mJdVZ2oz1x/%E4%B8%89%E6%98%8E%E6%B2%BB%E6%97%8F%E7%9A%84%E6%85%A2%E5%AF%8C%E7%AD%86%E8%A8%98.html</link>
-<guid isPermaLink="false">zlibrary-e33023aeee6fc7ef</guid>
-<pubDate>Fri, 20 Nov 2026 00:01:08 +0000</pubDate>
-</item>
-<item>
-<title>校雠广义(全四册)</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/book/e12Z3Wea1v/%E6%A0%A1%E9%9B%A0%E5%B9%BF%E4%B9%89%E5%85%A8%E5%9B%9B%E5%86%8C.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/636973fa722ba51ddac6cc982f1009bab81cfa5cb588a722fc83a53ab116926a.jpg" alt="校雠广义(全四册)" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;">中华书局有限公司</div><div style="color: #007acc; font-style: italic;">程千帆、徐有富</div><div style="color: #888;">2020</div></td></tr></table>]]></description>
-<link>https://tw.zlib.bz/book/e12Z3Wea1v/%E6%A0%A1%E9%9B%A0%E5%B9%BF%E4%B9%89%E5%85%A8%E5%9B%9B%E5%86%8C.html</link>
-<guid isPermaLink="false">zlibrary-05ea46a10b4a2c29</guid>
-<pubDate>Fri, 20 Nov 2026 00:01:07 +0000</pubDate>
-</item>
-<item>
-<title>六朝清羽记</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/book/xJe5Do8RJd/%E5%85%AD%E6%9C%9D%E6%B8%85%E7%BE%BD%E8%AE%B0.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/f7db716dd52157e768c88f7c81d0a298a39234afaf1199fbd66bb5407f871fdc.jpg" alt="六朝清羽记" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;"></div><div style="color: #007acc; font-style: italic;">弄玉&amp;龙璇</div><div style="color: #888;">2025</div></td></tr></table>]]></description>
-<link>https://tw.zlib.bz/book/xJe5Do8RJd/%E5%85%AD%E6%9C%9D%E6%B8%85%E7%BE%BD%E8%AE%B0.html</link>
-<guid isPermaLink="false">zlibrary-e61ef63461ff8745</guid>
-<pubDate>Fri, 20 Nov 2026 00:01:06 +0000</pubDate>
-</item>
-<item>
-<title>至上者(注释修正)</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/book/nEWXBzoxJ7/%E8%87%B3%E4%B8%8A%E8%80%85%E6%B3%A8%E9%87%8A%E4%BF%AE%E6%AD%A3.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/3158a795092e57a5b1ea0f01128919f7fbb6d8c8ba1eb75f1d344c9f06d081f7.jpg" alt="至上者(注释修正)" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;">外语教学与研究出版社</div><div style="color: #007acc; font-style: italic;">奥古斯托·罗亚·巴斯托斯</div><div style="color: #888;">2024</div></td></tr></table>]]></description>
-<link>https://tw.zlib.bz/book/nEWXBzoxJ7/%E8%87%B3%E4%B8%8A%E8%80%85%E6%B3%A8%E9%87%8A%E4%BF%AE%E6%AD%A3.html</link>
-<guid isPermaLink="false">zlibrary-9b42dba58553125d</guid>
-<pubDate>Fri, 20 Nov 2026 00:01:05 +0000</pubDate>
-</item>
-<item>
-<title>东方学(注释修正)</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/book/lwzB9j8kwy/%E4%B8%9C%E6%96%B9%E5%AD%A6%E6%B3%A8%E9%87%8A%E4%BF%AE%E6%AD%A3.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/64e6249696892a50a790bf97811274ecd72cea66df34445c5822507ea34833ae.jpg" alt="东方学(注释修正)" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;">生活·读书·新知三联书店</div><div style="color: #007acc; font-style: italic;">爱德华·W. 萨义德</div><div style="color: #888;">2019</div></td></tr></table>]]></description>
-<link>https://tw.zlib.bz/book/lwzB9j8kwy/%E4%B8%9C%E6%96%B9%E5%AD%A6%E6%B3%A8%E9%87%8A%E4%BF%AE%E6%AD%A3.html</link>
-<guid isPermaLink="false">zlibrary-0823b351d63678ce</guid>
-<pubDate>Fri, 20 Nov 2026 00:01:04 +0000</pubDate>
-</item>
-<item>
-<title>亡者交响曲(注释修正)</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/book/0EqrD2GRJX/%E4%BA%A1%E8%80%85%E4%BA%A4%E5%93%8D%E6%9B%B2%E6%B3%A8%E9%87%8A%E4%BF%AE%E6%AD%A3.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/9185711edf41babe5ebf596ce3ffbbbcee6c9c3dc09381cf9fa18b93e0040b3c.jpg" alt="亡者交响曲(注释修正)" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;">五洲传播出版社</div><div style="color: #007acc; font-style: italic;">阿巴斯·马阿鲁菲</div><div style="color: #888;">2019</div></td></tr></table>]]></description>
-<link>https://tw.zlib.bz/book/0EqrD2GRJX/%E4%BA%A1%E8%80%85%E4%BA%A4%E5%93%8D%E6%9B%B2%E6%B3%A8%E9%87%8A%E4%BF%AE%E6%AD%A3.html</link>
-<guid isPermaLink="false">zlibrary-6d36d8e987a825fb</guid>
-<pubDate>Fri, 20 Nov 2026 00:01:03 +0000</pubDate>
-</item>
-<item>
-<title>从莫斯科到佩图什基(注释修正)</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/book/p19Z0BKoEe/%E4%BB%8E%E8%8E%AB%E6%96%AF%E7%A7%91%E5%88%B0%E4%BD%A9%E5%9B%BE%E4%BB%80%E5%9F%BA%E6%B3%A8%E9%87%8A%E4%BF%AE%E6%AD%A3.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/9ff1469e56ec17210eddbe6fce34511e6a0cc67f6ae80c87d67dc481f55d8dc5.jpg" alt="从莫斯科到佩图什基(注释修正)" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;">漓江出版社</div><div style="color: #007acc; font-style: italic;">韦涅季克特·叶罗费耶夫</div><div style="color: #888;">2014</div></td></tr></table>]]></description>
-<link>https://tw.zlib.bz/book/p19Z0BKoEe/%E4%BB%8E%E8%8E%AB%E6%96%AF%E7%A7%91%E5%88%B0%E4%BD%A9%E5%9B%BE%E4%BB%80%E5%9F%BA%E6%B3%A8%E9%87%8A%E4%BF%AE%E6%AD%A3.html</link>
-<guid isPermaLink="false">zlibrary-1051257f0feb9342</guid>
-<pubDate>Fri, 20 Nov 2026 00:01:02 +0000</pubDate>
-</item>
-<item>
-<title>迷失的人</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/book/e12Z3abn1v/%E8%BF%B7%E5%A4%B1%E7%9A%84%E4%BA%BA.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/88dde88f20e0397d6a7b7893204837500f601e688002c5c26fb8b7b9a4bd91da.jpg" alt="迷失的人" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;">上海人民出版社</div><div style="color: #007acc; font-style: italic;">阿明·马洛夫</div><div style="color: #888;">2014</div></td></tr></table>]]></description>
-<link>https://tw.zlib.bz/book/e12Z3abn1v/%E8%BF%B7%E5%A4%B1%E7%9A%84%E4%BA%BA.html</link>
-<guid isPermaLink="false">zlibrary-0a762846e39b024e</guid>
-<pubDate>Fri, 20 Nov 2026 00:01:01 +0000</pubDate>
-</item>
-<item>
-<title>孙子用兵大智慧</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/book/M1YjBVXbE2/%E5%AD%99%E5%AD%90%E7%94%A8%E5%85%B5%E5%A4%A7%E6%99%BA%E6%85%A7.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/23cb2ad0fca52661f5b3ef3ea1c093e72b3d492a8fcafd4c78405b00ad2ec7df.jpg" alt="孙子用兵大智慧" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;"></div><div style="color: #007acc; font-style: italic;">李宏</div><div style="color: #888;"></div></td></tr></table>]]></description>
-<link>https://tw.zlib.bz/book/M1YjBVXbE2/%E5%AD%99%E5%AD%90%E7%94%A8%E5%85%B5%E5%A4%A7%E6%99%BA%E6%85%A7.html</link>
-<guid isPermaLink="false">zlibrary-2991025fc928db7a</guid>
-<pubDate>Fri, 20 Nov 2026 00:01:00 +0000</pubDate>
-</item>
-<item>
-<title>乾隆下江南</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/book/21r3DvLzEd/%E4%B9%BE%E9%9A%86%E4%B8%8B%E6%B1%9F%E5%8D%97.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/7c931d3291043c0ed6e156408cdb9b0c72b8391461b86d9ba3e096cc7db0181e.jpg" alt="乾隆下江南" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;"></div><div style="color: #007acc; font-style: italic;">乾隆</div><div style="color: #888;"></div></td></tr></table>]]></description>
-<link>https://tw.zlib.bz/book/21r3DvLzEd/%E4%B9%BE%E9%9A%86%E4%B8%8B%E6%B1%9F%E5%8D%97.html</link>
-<guid isPermaLink="false">zlibrary-60705c215974e66a</guid>
-<pubDate>Fri, 20 Nov 2026 00:00:59 +0000</pubDate>
-</item>
-<item>
-<title>千古家训</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/book/Ww6Z0nxXw7/%E5%8D%83%E5%8F%A4%E5%AE%B6%E8%AE%AD.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/3b305b7592783d3eb8db5454b514846646c597e74e75b6b3aa6d910514f46076.jpg" alt="千古家训" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;"></div><div style="color: #007acc; font-style: italic;">杨义堂</div><div style="color: #888;"></div></td></tr></table>]]></description>
-<link>https://tw.zlib.bz/book/Ww6Z0nxXw7/%E5%8D%83%E5%8F%A4%E5%AE%B6%E8%AE%AD.html</link>
-<guid isPermaLink="false">zlibrary-111017fd57f6fa40</guid>
-<pubDate>Fri, 20 Nov 2026 00:00:58 +0000</pubDate>
-</item>
-<item>
-<title>中国历代皇子夺权上位手段 (上)</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/book/rEMMK04gEm/%E4%B8%AD%E5%9B%BD%E5%8E%86%E4%BB%A3%E7%9A%87%E5%AD%90%E5%A4%BA%E6%9D%83%E4%B8%8A%E4%BD%8D%E6%89%8B%E6%AE%B5-%E4%B8%8A.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/8ffec48dfe201d23a3880c30eed3c3079f3f14337d44838efce282fb16037a8a.jpg" alt="中国历代皇子夺权上位手段 (上)" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;"></div><div style="color: #007acc; font-style: italic;">李宏</div><div style="color: #888;"></div></td></tr></table>]]></description>
-<link>https://tw.zlib.bz/book/rEMMK04gEm/%E4%B8%AD%E5%9B%BD%E5%8E%86%E4%BB%A3%E7%9A%87%E5%AD%90%E5%A4%BA%E6%9D%83%E4%B8%8A%E4%BD%8D%E6%89%8B%E6%AE%B5-%E4%B8%8A.html</link>
-<guid isPermaLink="false">zlibrary-967b644771654463</guid>
-<pubDate>Fri, 20 Nov 2026 00:00:57 +0000</pubDate>
-</item>
-<item>
-<title>大清的那些皇贵妃们</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/book/e1LYBl3qE8/%E5%A4%A7%E6%B8%85%E7%9A%84%E9%82%A3%E4%BA%9B%E7%9A%87%E8%B4%B5%E5%A6%83%E4%BB%AC.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/54a6e7ec880e510c1fe33b56947bedde4918ad4a4fe4ba6dade967bbeb4a4ffc.png" alt="大清的那些皇贵妃们" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;"></div><div style="color: #007acc; font-style: italic;">飘得太远的哈达</div><div style="color: #888;"></div></td></tr></table>]]></description>
-<link>https://tw.zlib.bz/book/e1LYBl3qE8/%E5%A4%A7%E6%B8%85%E7%9A%84%E9%82%A3%E4%BA%9B%E7%9A%87%E8%B4%B5%E5%A6%83%E4%BB%AC.html</link>
-<guid isPermaLink="false">zlibrary-a9ac2c78bc3a18f5</guid>
-<pubDate>Fri, 20 Nov 2026 00:00:56 +0000</pubDate>
-</item>
-<item>
-<title>中国货币史</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/book/vwnYem8OJV/%E4%B8%AD%E5%9B%BD%E8%B4%A7%E5%B8%81%E5%8F%B2.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/791a1b45363da456b4a441e3301434cc494bd51c69089e50376e3d7e7317d222.jpg" alt="中国货币史" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;">中国人民大学出版社</div><div style="color: #007acc; font-style: italic;">彭信威</div><div style="color: #888;">2020</div></td></tr></table>]]></description>
-<link>https://tw.zlib.bz/book/vwnYem8OJV/%E4%B8%AD%E5%9B%BD%E8%B4%A7%E5%B8%81%E5%8F%B2.html</link>
-<guid isPermaLink="false">zlibrary-e121d785ad594fba</guid>
-<pubDate>Fri, 20 Nov 2026 00:00:55 +0000</pubDate>
-</item>
-<item>
-<title>清圣祖康熙安内攘外谋略(上)</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/book/O10Z6RGdJ3/%E6%B8%85%E5%9C%A3%E7%A5%96%E5%BA%B7%E7%86%99%E5%AE%89%E5%86%85%E6%94%98%E5%A4%96%E8%B0%8B%E7%95%A5%E4%B8%8A.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/b9e48c629996f240a941e6c2df9a1f9751788b4c22d32d2d7c082490b84dce9c.jpg" alt="清圣祖康熙安内攘外谋略(上)" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;"></div><div style="color: #007acc; font-style: italic;">于立文</div><div style="color: #888;"></div></td></tr></table>]]></description>
-<link>https://tw.zlib.bz/book/O10Z6RGdJ3/%E6%B8%85%E5%9C%A3%E7%A5%96%E5%BA%B7%E7%86%99%E5%AE%89%E5%86%85%E6%94%98%E5%A4%96%E8%B0%8B%E7%95%A5%E4%B8%8A.html</link>
-<guid isPermaLink="false">zlibrary-9b5d5c22a70bf591</guid>
-<pubDate>Fri, 20 Nov 2026 00:00:54 +0000</pubDate>
-</item>
-<item>
-<title>词学集成</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/book/oJlaDqLpwA/%E8%AF%8D%E5%AD%A6%E9%9B%86%E6%88%90.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/14155f2d7d722790111ac82f8b636892ba3c3ba637e42f512b2929ba6e761aca.jpg" alt="词学集成" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;"></div><div style="color: #007acc; font-style: italic;">江顺诒</div><div style="color: #888;"></div></td></tr></table>]]></description>
-<link>https://tw.zlib.bz/book/oJlaDqLpwA/%E8%AF%8D%E5%AD%A6%E9%9B%86%E6%88%90.html</link>
-<guid isPermaLink="false">zlibrary-dadb9af67b0bc4b0</guid>
-<pubDate>Fri, 20 Nov 2026 00:00:53 +0000</pubDate>
-</item>
-<item>
-<title>换个角度读历史</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/book/MEBV0Wn3EX/%E6%8D%A2%E4%B8%AA%E8%A7%92%E5%BA%A6%E8%AF%BB%E5%8E%86%E5%8F%B2.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/e1024e9f4c05b53d21a6e1102821dfeae881ed9f289921ff8db96248ac88140b.jpg" alt="换个角度读历史" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;"></div><div style="color: #007acc; font-style: italic;">安德鲁·玛尔 著；邢科 汪辉 译</div><div style="color: #888;"></div></td></tr></table>]]></description>
-<link>https://tw.zlib.bz/book/MEBV0Wn3EX/%E6%8D%A2%E4%B8%AA%E8%A7%92%E5%BA%A6%E8%AF%BB%E5%8E%86%E5%8F%B2.html</link>
-<guid isPermaLink="false">zlibrary-2024f7a54c5e7a4f</guid>
-<pubDate>Fri, 20 Nov 2026 00:00:52 +0000</pubDate>
-</item>
-<item>
-<title>御制乐善堂全集定本</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/book/nJjyDkoKEg/%E5%BE%A1%E5%88%B6%E4%B9%90%E5%96%84%E5%A0%82%E5%85%A8%E9%9B%86%E5%AE%9A%E6%9C%AC.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/617fb972dc9ec2beaf4730d1331240d0622d2bca9feae8ffe2f0aa681a016acd.jpg" alt="御制乐善堂全集定本" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;"></div><div style="color: #007acc; font-style: italic;">乾隆</div><div style="color: #888;"></div></td></tr></table>]]></description>
-<link>https://tw.zlib.bz/book/nJjyDkoKEg/%E5%BE%A1%E5%88%B6%E4%B9%90%E5%96%84%E5%A0%82%E5%85%A8%E9%9B%86%E5%AE%9A%E6%9C%AC.html</link>
-<guid isPermaLink="false">zlibrary-6a9b22851ff4c1fc</guid>
-<pubDate>Fri, 20 Nov 2026 00:00:51 +0000</pubDate>
-</item>
-<item>
-<title>仓鼠后备军</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/book/nEWXBzrBJ7/%E4%BB%93%E9%BC%A0%E5%90%8E%E5%A4%87%E5%86%9B.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/74e79217110f67fcf95bbd3212e51231d63882f3a7a4b7428444183729da63aa.jpg" alt="仓鼠后备军" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;"></div><div style="color: #007acc; font-style: italic;">天下为纸</div><div style="color: #888;"></div></td></tr></table>]]></description>
-<link>https://tw.zlib.bz/book/nEWXBzrBJ7/%E4%BB%93%E9%BC%A0%E5%90%8E%E5%A4%87%E5%86%9B.html</link>
-<guid isPermaLink="false">zlibrary-3d6a6a71504694c4</guid>
-<pubDate>Fri, 20 Nov 2026 00:00:50 +0000</pubDate>
-</item>
-<item>
-<title>云养龙崽app</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/book/5wp6D7RdEy/%E4%BA%91%E5%85%BB%E9%BE%99%E5%B4%BDapp.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/43836851e70982f2577455880f158b93737e3fb01a5f8e7b9e82e0bb9ec0ffe8.jpg" alt="云养龙崽app" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;"></div><div style="color: #007acc; font-style: italic;">月见茶</div><div style="color: #888;"></div></td></tr></table>]]></description>
-<link>https://tw.zlib.bz/book/5wp6D7RdEy/%E4%BA%91%E5%85%BB%E9%BE%99%E5%B4%BDapp.html</link>
-<guid isPermaLink="false">zlibrary-0f273955ee05f138</guid>
-<pubDate>Fri, 20 Nov 2026 00:00:49 +0000</pubDate>
-</item>
-<item>
-<title>有老婆的小怪物就是了不起</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/book/vw7Z0gQnJA/%E6%9C%89%E8%80%81%E5%A9%86%E7%9A%84%E5%B0%8F%E6%80%AA%E7%89%A9%E5%B0%B1%E6%98%AF%E4%BA%86%E4%B8%8D%E8%B5%B7.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/c5e0e1f0881a5014f96e0e0caf880ee6098269ca257be8babe9a0f99d89ebf81.jpg" alt="有老婆的小怪物就是了不起" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;"></div><div style="color: #007acc; font-style: italic;">红心K</div><div style="color: #888;"></div></td></tr></table>]]></description>
-<link>https://tw.zlib.bz/book/vw7Z0gQnJA/%E6%9C%89%E8%80%81%E5%A9%86%E7%9A%84%E5%B0%8F%E6%80%AA%E7%89%A9%E5%B0%B1%E6%98%AF%E4%BA%86%E4%B8%8D%E8%B5%B7.html</link>
-<guid isPermaLink="false">zlibrary-2723cbb28d417460</guid>
-<pubDate>Fri, 20 Nov 2026 00:00:48 +0000</pubDate>
-</item>
-<item>
-<title>辽火新明</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/book/mJdVWa9o1x/%E8%BE%BD%E7%81%AB%E6%96%B0%E6%98%8E.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/fa3504f175565d8284efc44d0bdd2434306f14ed91321823631e1446c36baf78.png" alt="辽火新明" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;"></div><div style="color: #007acc; font-style: italic;">富达北御千骑</div><div style="color: #888;"></div></td></tr></table>]]></description>
-<link>https://tw.zlib.bz/book/mJdVWa9o1x/%E8%BE%BD%E7%81%AB%E6%96%B0%E6%98%8E.html</link>
-<guid isPermaLink="false">zlibrary-9d3597f331c0371d</guid>
-<pubDate>Fri, 20 Nov 2026 00:00:47 +0000</pubDate>
-</item>
-<item>
-<title>崛起1934:从破局东南开始</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/book/5JvgxpAKwb/%E5%B4%9B%E8%B5%B71934%E4%BB%8E%E7%A0%B4%E5%B1%80%E4%B8%9C%E5%8D%97%E5%BC%80%E5%A7%8B.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/a4fa03d2ca5cfeec80688ac349faa3cb4b7a00e1f613967116a7adeddfe59e6a.png" alt="崛起1934:从破局东南开始" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;"></div><div style="color: #007acc; font-style: italic;">佩兰公子</div><div style="color: #888;"></div></td></tr></table>]]></description>
-<link>https://tw.zlib.bz/book/5JvgxpAKwb/%E5%B4%9B%E8%B5%B71934%E4%BB%8E%E7%A0%B4%E5%B1%80%E4%B8%9C%E5%8D%97%E5%BC%80%E5%A7%8B.html</link>
-<guid isPermaLink="false">zlibrary-7e50c6e5ea9cde84</guid>
-<pubDate>Fri, 20 Nov 2026 00:00:46 +0000</pubDate>
-</item>
-<item>
-<title>剪辑红色史诗,秦皇汉武泪崩了</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/book/n1yx9QqWw8/%E5%89%AA%E8%BE%91%E7%BA%A2%E8%89%B2%E5%8F%B2%E8%AF%97%E7%A7%A6%E7%9A%87%E6%B1%89%E6%AD%A6%E6%B3%AA%E5%B4%A9%E4%BA%86.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/bdadff8be54409e1695074362b2264b9baea40fef128a88030b9c595095eba61.png" alt="剪辑红色史诗,秦皇汉武泪崩了" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;"></div><div style="color: #007acc; font-style: italic;">冬天的太阳1</div><div style="color: #888;"></div></td></tr></table>]]></description>
-<link>https://tw.zlib.bz/book/n1yx9QqWw8/%E5%89%AA%E8%BE%91%E7%BA%A2%E8%89%B2%E5%8F%B2%E8%AF%97%E7%A7%A6%E7%9A%87%E6%B1%89%E6%AD%A6%E6%B3%AA%E5%B4%A9%E4%BA%86.html</link>
-<guid isPermaLink="false">zlibrary-f61188e011ce7d1d</guid>
-<pubDate>Fri, 20 Nov 2026 00:00:45 +0000</pubDate>
-</item>
-<item>
-<title>清朝秘史(免费公版书)</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/book/Ww6Zo6r5w7/%E6%B8%85%E6%9C%9D%E7%A7%98%E5%8F%B2%E5%85%8D%E8%B4%B9%E5%85%AC%E7%89%88%E4%B9%A6.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/ffddc05fcd30f0579b758e8baf206dd741f2c9820ea2d13dbe17705ae914d6eb.jpg" alt="清朝秘史(免费公版书)" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;"></div><div style="color: #007acc; font-style: italic;">陆士谔</div><div style="color: #888;"></div></td></tr></table>]]></description>
-<link>https://tw.zlib.bz/book/Ww6Zo6r5w7/%E6%B8%85%E6%9C%9D%E7%A7%98%E5%8F%B2%E5%85%8D%E8%B4%B9%E5%85%AC%E7%89%88%E4%B9%A6.html</link>
-<guid isPermaLink="false">zlibrary-bd24edc970f998be</guid>
-<pubDate>Fri, 20 Nov 2026 00:00:44 +0000</pubDate>
-</item>
-<item>
-<title>南明:从亡命南逃到明光中兴</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/book/rEMMQyOREm/%E5%8D%97%E6%98%8E%E4%BB%8E%E4%BA%A1%E5%91%BD%E5%8D%97%E9%80%83%E5%88%B0%E6%98%8E%E5%85%89%E4%B8%AD%E5%85%B4.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/3b7e256150d1c5a0a422b8a23fc8fd8ce91f1f59b4229e855ab99af3234b4e65.png" alt="南明:从亡命南逃到明光中兴" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;"></div><div style="color: #007acc; font-style: italic;">梦想成为斯总</div><div style="color: #888;">2026</div></td></tr></table>]]></description>
-<link>https://tw.zlib.bz/book/rEMMQyOREm/%E5%8D%97%E6%98%8E%E4%BB%8E%E4%BA%A1%E5%91%BD%E5%8D%97%E9%80%83%E5%88%B0%E6%98%8E%E5%85%89%E4%B8%AD%E5%85%B4.html</link>
-<guid isPermaLink="false">zlibrary-585f8a7bc32970f8</guid>
-<pubDate>Fri, 20 Nov 2026 00:00:43 +0000</pubDate>
-</item>
-<item>
-<title>开局五百人,结局一个国</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/book/M1Yjbo68E2/%E5%BC%80%E5%B1%80%E4%BA%94%E7%99%BE%E4%BA%BA%E7%BB%93%E5%B1%80%E4%B8%80%E4%B8%AA%E5%9B%BD.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/b29aea9805cef6f0454a62c3ae89b39b33e995b20d008b5b1fa2684375ff7ea0.png" alt="开局五百人,结局一个国" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;"></div><div style="color: #007acc; font-style: italic;">爱斯基魔人</div><div style="color: #888;">2026</div></td></tr></table>]]></description>
-<link>https://tw.zlib.bz/book/M1Yjbo68E2/%E5%BC%80%E5%B1%80%E4%BA%94%E7%99%BE%E4%BA%BA%E7%BB%93%E5%B1%80%E4%B8%80%E4%B8%AA%E5%9B%BD.html</link>
-<guid isPermaLink="false">zlibrary-387f31425fd9aacf</guid>
-<pubDate>Fri, 20 Nov 2026 00:00:42 +0000</pubDate>
-</item>
-<item>
-<title>铁血大明帝国</title>
-<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.zlib.bz/book/NE4ZoMaPw8/%E9%93%81%E8%A1%80%E5%A4%A7%E6%98%8E%E5%B8%9D%E5%9B%BD.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/52a3f03ba1735227d27bbfbda38efa70cf42da0ae14da7c3b264bb120c4bbd72.jpg" alt="铁血大明帝国" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;"></div><div style="color: #007acc; font-style: italic;">牛牛狠牛气</div><div style="color: #888;"></div></td></tr></table>]]></description>
-<link>https://tw.zlib.bz/book/NE4ZoMaPw8/%E9%93%81%E8%A1%80%E5%A4%A7%E6%98%8E%E5%B8%9D%E5%9B%BD.html</link>
-<guid isPermaLink="false">zlibrary-8b53c16259a46455</guid>
-<pubDate>Fri, 20 Nov 2026 00:00:41 +0000</pubDate>
 </item>
 </channel>
 </rss>
