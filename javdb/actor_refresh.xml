@@ -4,12 +4,22 @@
     <title>JA_VDB_Actor_Refresh</title>
     <link>https://javdb.com/</link>
     <description>JavDB 演員資料定期整理的執行回報</description>
-    <lastBuildDate>Fri, 04 Dec 2026 04:03:19 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 04:03:16 +0000</lastBuildDate>
     <image>
       <url>https://javdb.com/favicon-32x32.png</url>
       <title>JA_VDB_Actor_Refresh</title>
       <link>https://javdb.com/</link>
     </image>
+    <item>
+      <title>🟢 演員整理正常 | 檢查 5 位，皆無須更新</title>
+      <link>https://javdb.com/</link>
+      <description><![CDATA[執行時間：2026-12-05 12:03 台北時間<br>
+合併模式：append_only<br>
+本次排入：5 位<br>
+檢查過、無須更新（5 位）：<a href="https://javdb.com/actors/Y8Mx">古川伊織</a>、<a href="https://javdb.com/actors/meK9R">朝陽惠麻</a>、<a href="https://javdb.com/actors/ZOM6">佐佐木明希</a>、<a href="https://javdb.com/actors/pPQq">由愛可奈</a>、<a href="https://javdb.com/actors/2aaPZ">吉永好美</a>]]></description>
+      <guid isPermaLink="false">urn:javdb:actor-refresh:2026-12-05T04:03:06.513996+00:00</guid>
+      <pubDate>Sat, 05 Dec 2026 04:03:06 +0000</pubDate>
+    </item>
     <item>
       <title>🟢 演員整理正常 | 檢查 5 位，皆無須更新</title>
       <link>https://javdb.com/</link>
@@ -126,20 +136,6 @@
 　<a href="https://javdb.com/actors/YW7z">西田那津</a>：需要登入，本次放棄]]></description>
       <guid isPermaLink="false">urn:javdb:actor-refresh:2026-11-22T04:00:13.219998+00:00</guid>
       <pubDate>Sun, 22 Nov 2026 04:00:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>🟡 演員整理完成（過程有狀況）| 成功 2 位、沒處理到 3 位</title>
-      <link>https://javdb.com/</link>
-      <description><![CDATA[執行時間：2026-11-21 12:00 台北時間<br>
-合併模式：append_only<br>
-本次排入：5 位<br>
-檢查過、無須更新（2 位）：<a href="https://javdb.com/actors/79BR">永井美雛</a>、<a href="https://javdb.com/actors/QNen">岬奈奈美</a><br>
-沒處理到，下次會再試（3 位）：<br>
-　<a href="https://javdb.com/actors/RdAZp">末広純</a>：需要登入，本次放棄<br>
-　<a href="https://javdb.com/actors/z0GW">AIKA</a>：需要登入，本次放棄<br>
-　<a href="https://javdb.com/actors/YW7z">西田那津</a>：需要登入，本次放棄]]></description>
-      <guid isPermaLink="false">urn:javdb:actor-refresh:2026-11-21T04:00:16.455174+00:00</guid>
-      <pubDate>Sat, 21 Nov 2026 04:00:16 +0000</pubDate>
     </item>
   </channel>
 </rss>
