@@ -4,12 +4,22 @@
     <title>JA_VDB_Actor_Refresh</title>
     <link>https://javdb.com/</link>
     <description>JavDB 演員資料定期整理的執行回報</description>
-    <lastBuildDate>Sat, 05 Dec 2026 04:03:16 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 04:03:17 +0000</lastBuildDate>
     <image>
       <url>https://javdb.com/favicon-32x32.png</url>
       <title>JA_VDB_Actor_Refresh</title>
       <link>https://javdb.com/</link>
     </image>
+    <item>
+      <title>🟢 演員整理正常 | 檢查 5 位，皆無須更新</title>
+      <link>https://javdb.com/</link>
+      <description><![CDATA[執行時間：2026-12-06 12:03 台北時間<br>
+合併模式：append_only<br>
+本次排入：5 位<br>
+檢查過、無須更新（5 位）：<a href="https://javdb.com/actors/44Z6">小川桃果</a>、<a href="https://javdb.com/actors/0YZq">白石茉莉奈</a>、<a href="https://javdb.com/actors/bvWB">櫻空桃</a>、<a href="https://javdb.com/actors/A0Qy">森澤佳奈</a>、<a href="https://javdb.com/actors/90wR">天音真比奈</a>]]></description>
+      <guid isPermaLink="false">urn:javdb:actor-refresh:2026-12-06T04:03:06.641190+00:00</guid>
+      <pubDate>Sun, 06 Dec 2026 04:03:06 +0000</pubDate>
+    </item>
     <item>
       <title>🟢 演員整理正常 | 檢查 5 位，皆無須更新</title>
       <link>https://javdb.com/</link>
@@ -122,20 +132,6 @@
 檢查過、無須更新（5 位）：<a href="https://javdb.com/actors/RdAZp">末広純</a>、<a href="https://javdb.com/actors/z0GW">AIKA</a>、<a href="https://javdb.com/actors/YW7z">西田那津</a>、<a href="https://javdb.com/actors/QVvaq">與田櫻</a>、<a href="https://javdb.com/actors/94m6">松本芽依</a>]]></description>
       <guid isPermaLink="false">urn:javdb:actor-refresh:2026-11-23T04:00:16.377380+00:00</guid>
       <pubDate>Mon, 23 Nov 2026 04:00:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>🟡 演員整理完成（過程有狀況）| 成功 2 位、沒處理到 3 位</title>
-      <link>https://javdb.com/</link>
-      <description><![CDATA[執行時間：2026-11-22 12:00 台北時間<br>
-合併模式：append_only<br>
-本次排入：5 位<br>
-檢查過、無須更新（2 位）：<a href="https://javdb.com/actors/NxGN">望月彩花</a>、<a href="https://javdb.com/actors/ZzNm">神宮寺奈緒</a><br>
-沒處理到，下次會再試（3 位）：<br>
-　<a href="https://javdb.com/actors/RdAZp">末広純</a>：需要登入，本次放棄<br>
-　<a href="https://javdb.com/actors/z0GW">AIKA</a>：需要登入，本次放棄<br>
-　<a href="https://javdb.com/actors/YW7z">西田那津</a>：需要登入，本次放棄]]></description>
-      <guid isPermaLink="false">urn:javdb:actor-refresh:2026-11-22T04:00:13.219998+00:00</guid>
-      <pubDate>Sun, 22 Nov 2026 04:00:13 +0000</pubDate>
     </item>
   </channel>
 </rss>
