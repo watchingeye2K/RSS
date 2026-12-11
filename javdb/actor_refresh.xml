@@ -4,12 +4,22 @@
     <title>JA_VDB_Actor_Refresh</title>
     <link>https://javdb.com/</link>
     <description>JavDB 演員資料定期整理的執行回報</description>
-    <lastBuildDate>Thu, 10 Dec 2026 04:03:24 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 04:03:18 +0000</lastBuildDate>
     <image>
       <url>https://javdb.com/favicon-32x32.png</url>
       <title>JA_VDB_Actor_Refresh</title>
       <link>https://javdb.com/</link>
     </image>
+    <item>
+      <title>🟢 演員整理正常 | 檢查 5 位，皆無須更新</title>
+      <link>https://javdb.com/</link>
+      <description><![CDATA[執行時間：2026-12-11 12:03 台北時間<br>
+合併模式：append_only<br>
+本次排入：5 位<br>
+檢查過、無須更新（5 位）：<a href="https://javdb.com/actors/35nYb">九条滿</a>、<a href="https://javdb.com/actors/nePV6">逢見梨花</a>、<a href="https://javdb.com/actors/05OX">通野未帆</a>、<a href="https://javdb.com/actors/p39We">桃瀬ひまり</a>、<a href="https://javdb.com/actors/g7WA">水川蓳</a>]]></description>
+      <guid isPermaLink="false">urn:javdb:actor-refresh:2026-12-11T04:03:07.695935+00:00</guid>
+      <pubDate>Fri, 11 Dec 2026 04:03:07 +0000</pubDate>
+    </item>
     <item>
       <title>🟢 演員整理正常 | 檢查 5 位，皆無須更新</title>
       <link>https://javdb.com/</link>
@@ -122,16 +132,6 @@
 檢查過、無須更新（5 位）：<a href="https://javdb.com/actors/AzWO">木下柚花</a>、<a href="https://javdb.com/actors/33nb">柚木蒂娜</a>、<a href="https://javdb.com/actors/BWy1">藤浦惠</a>、<a href="https://javdb.com/actors/vNZ8">今井夏帆</a>、<a href="https://javdb.com/actors/X5AJ">春原未来</a>]]></description>
       <guid isPermaLink="false">urn:javdb:actor-refresh:2026-11-28T04:00:14.806181+00:00</guid>
       <pubDate>Sat, 28 Nov 2026 04:00:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>🟢 演員整理正常 | 檢查 5 位，皆無須更新</title>
-      <link>https://javdb.com/</link>
-      <description><![CDATA[執行時間：2026-11-27 12:00 台北時間<br>
-合併模式：append_only<br>
-本次排入：5 位<br>
-檢查過、無須更新（5 位）：<a href="https://javdb.com/actors/1G09">有栖花緋</a>、<a href="https://javdb.com/actors/YgJx">伊藤舞雪</a>、<a href="https://javdb.com/actors/WMEe">ことね</a>、<a href="https://javdb.com/actors/8Ga3">米倉穂香</a>、<a href="https://javdb.com/actors/RJM8">新有菜</a>]]></description>
-      <guid isPermaLink="false">urn:javdb:actor-refresh:2026-11-27T04:00:16.861875+00:00</guid>
-      <pubDate>Fri, 27 Nov 2026 04:00:16 +0000</pubDate>
     </item>
   </channel>
 </rss>
