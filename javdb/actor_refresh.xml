@@ -4,12 +4,24 @@
     <title>JA_VDB_Actor_Refresh</title>
     <link>https://javdb.com/</link>
     <description>JavDB 演員資料定期整理的執行回報</description>
-    <lastBuildDate>Sat, 12 Dec 2026 04:03:17 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 04:03:17 +0000</lastBuildDate>
     <image>
       <url>https://javdb.com/favicon-32x32.png</url>
       <title>JA_VDB_Actor_Refresh</title>
       <link>https://javdb.com/</link>
     </image>
+    <item>
+      <title>🟡 演員整理完成（過程有狀況）| 成功 4 位、沒處理到 1 位</title>
+      <link>https://javdb.com/</link>
+      <description><![CDATA[執行時間：2026-12-13 12:03 台北時間<br>
+合併模式：append_only<br>
+本次排入：5 位<br>
+檢查過、無須更新（4 位）：<a href="https://javdb.com/actors/EnXJ">小倉由菜</a>、<a href="https://javdb.com/actors/RXbR">AIKA</a>、<a href="https://javdb.com/actors/pZae">竹内有紀</a>、<a href="https://javdb.com/actors/8VZME">七碧のあ</a><br>
+沒處理到，下次會再試（1 位）：<br>
+　<a href="https://javdb.com/actors/888O">小川桃果</a>：需要登入，本次放棄]]></description>
+      <guid isPermaLink="false">urn:javdb:actor-refresh:2026-12-13T04:03:05.752549+00:00</guid>
+      <pubDate>Sun, 13 Dec 2026 04:03:05 +0000</pubDate>
+    </item>
     <item>
       <title>🟡 演員整理完成（過程有狀況）| 成功 4 位、沒處理到 1 位</title>
       <link>https://javdb.com/</link>
