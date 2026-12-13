@@ -2,14 +2,89 @@
 <rss version="2.0">
 <channel>
 <title>Z-Library</title>
-<link>https://tw.z-lib.gd</link>
+<link>https://tw.z-library.website</link>
 <description>from 2025.03.29</description>
-<lastBuildDate>Sun, 13 Dec 2026 12:03:52 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 16:06:09 +0000</lastBuildDate>
 <image>
 <url>https://raw.githubusercontent.com/watchingeye2K/RSS/main/zlibrary/favicon.png</url>
 <title>Z-Library</title>
-<link>https://tw.z-lib.gd</link>
+<link>https://tw.z-library.website</link>
 </image>
+<item>
+<title>🟡 00:03 2026.12.14｜已切換至 https://tw.z-library.website，新增 8 本</title>
+<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.z-library.website/s/?languages[]=traditional+chinese&languages[]=chinese&extensions[]=EPUB&order=date rel="noopener noreferrer" target="_blank" ><img src="https://raw.githubusercontent.com/watchingeye2K/RSS/main/zlibrary/favicon.png" alt="Z-Library" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;">檢查時間：2026-12-14 00:03:25（UTC+8）<br>
+【摘要】新增 8 本書籍<br>
+<br>
+【候補網域測試紀錄】<br>
+✗ https://tw.z-lib.gd → 失敗（html_length=108751、未比對到已知防護頁面特徵字串，原因不明）<br>
+✗ https://tw.z-lib.by → 失敗（html_length=109191、未比對到已知防護頁面特徵字串，原因不明）<br>
+✗ https://tw.z-lib.gl → 失敗（html_length=108751、未比對到已知防護頁面特徵字串，原因不明）<br>
+✗ https://tw.z-library.qa → 失敗（html_length=109123、未比對到已知防護頁面特徵字串，原因不明）<br>
+✓ https://tw.z-library.website → 成功<br>
+⚠ 已從 https://tw.z-lib.gd、https://tw.z-lib.by、https://tw.z-lib.gl、https://tw.z-library.qa 切換至 https://tw.z-library.website<br>
+<br>
+【嘗試紀錄】<br>
+第1次 成功</td></tr></table>]]></description>
+<link>https://tw.z-library.website/s/?languages[]=traditional+chinese&amp;languages[]=chinese&amp;extensions[]=EPUB&amp;order=date</link>
+<guid isPermaLink="false">zlibrary-5385be41434d9aa8</guid>
+<pubDate>Sun, 13 Dec 2026 16:03:34 +0000</pubDate>
+</item>
+<item>
+<title>向忠发的浮沉人生</title>
+<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.z-library.website/book/7Zzx99GJrR/%E5%90%91%E5%BF%A0%E5%8F%91%E7%9A%84%E6%B5%AE%E6%B2%89%E4%BA%BA%E7%94%9F.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/71fa1ee2151b5d5273e32d33e8acbce840a000944f46e3566d6f952eb8c1ce20.jpg" alt="向忠发的浮沉人生" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;">陕西人民出版社</div><div style="color: #007acc; font-style: italic;">熊廷华</div><div style="color: #888;">2016</div></td></tr></table>]]></description>
+<link>https://tw.z-library.website/book/7Zzx99GJrR/%E5%90%91%E5%BF%A0%E5%8F%91%E7%9A%84%E6%B5%AE%E6%B2%89%E4%BA%BA%E7%94%9F.html</link>
+<guid isPermaLink="false">zlibrary-143c8f27114053a2</guid>
+<pubDate>Sun, 13 Dec 2026 16:03:33 +0000</pubDate>
+</item>
+<item>
+<title>国家公敌汪精卫</title>
+<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.z-library.website/book/9Zj1ddkO6m/%E5%9B%BD%E5%AE%B6%E5%85%AC%E6%95%8C%E6%B1%AA%E7%B2%BE%E5%8D%AB.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/1798eeca724dd62bb472d840e7f4d7e7324107b28556e8f79906ade817cdad2d.jpg" alt="国家公敌汪精卫" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;">中国青年出版社</div><div style="color: #007acc; font-style: italic;">谭岩</div><div style="color: #888;">2013</div></td></tr></table>]]></description>
+<link>https://tw.z-library.website/book/9Zj1ddkO6m/%E5%9B%BD%E5%AE%B6%E5%85%AC%E6%95%8C%E6%B1%AA%E7%B2%BE%E5%8D%AB.html</link>
+<guid isPermaLink="false">zlibrary-2fbda4802ebfa2b4</guid>
+<pubDate>Sun, 13 Dec 2026 16:03:32 +0000</pubDate>
+</item>
+<item>
+<title>你一个武夫,谁让你炼剑的?</title>
+<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.z-library.website/book/1DPzPPX568/%E4%BD%A0%E4%B8%80%E4%B8%AA%E6%AD%A6%E5%A4%AB%E8%B0%81%E8%AE%A9%E4%BD%A0%E7%82%BC%E5%89%91%E7%9A%84.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/e83f5b3501cbf8cea6684f9454558bf0ab1282fe64b86a3a8c7d772bf6800b11.jpg" alt="你一个武夫,谁让你炼剑的?" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;"></div><div style="color: #007acc; font-style: italic;">鳄鱼打狗头</div><div style="color: #888;"></div></td></tr></table>]]></description>
+<link>https://tw.z-library.website/book/1DPzPPX568/%E4%BD%A0%E4%B8%80%E4%B8%AA%E6%AD%A6%E5%A4%AB%E8%B0%81%E8%AE%A9%E4%BD%A0%E7%82%BC%E5%89%91%E7%9A%84.html</link>
+<guid isPermaLink="false">zlibrary-9e2f4734d4efb0c2</guid>
+<pubDate>Sun, 13 Dec 2026 16:03:31 +0000</pubDate>
+</item>
+<item>
+<title>1966-1976 回首“文革”(上册): 中国十年“文革”分析与反思</title>
+<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.z-library.website/book/bDvBNNaNDy/19661976-%E5%9B%9E%E9%A6%96%E6%96%87%E9%9D%A9%E4%B8%8A%E5%86%8C-%E4%B8%AD%E5%9B%BD%E5%8D%81%E5%B9%B4%E6%96%87%E9%9D%A9%E5%88%86%E6%9E%90%E4%B8%8E%E5%8F%8D%E6%80%9D.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/da256b5c619904cfd0daf030432e0195fcf82c6275e7f5db760e38fdaf342d8b.jpg" alt="1966-1976 回首“文革”(上册): 中国十年“文革”分析与反思" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;">中共党史出版社</div><div style="color: #007acc; font-style: italic;">张化 苏采青 郑谦 王寅城</div><div style="color: #888;">1999</div></td></tr></table>]]></description>
+<link>https://tw.z-library.website/book/bDvBNNaNDy/19661976-%E5%9B%9E%E9%A6%96%E6%96%87%E9%9D%A9%E4%B8%8A%E5%86%8C-%E4%B8%AD%E5%9B%BD%E5%8D%81%E5%B9%B4%E6%96%87%E9%9D%A9%E5%88%86%E6%9E%90%E4%B8%8E%E5%8F%8D%E6%80%9D.html</link>
+<guid isPermaLink="false">zlibrary-214058be7acae720</guid>
+<pubDate>Sun, 13 Dec 2026 16:03:30 +0000</pubDate>
+</item>
+<item>
+<title>蛊真人(人祖传)</title>
+<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.z-library.website/book/eDbRwwA4DM/%E8%9B%8A%E7%9C%9F%E4%BA%BA%E4%BA%BA%E7%A5%96%E4%BC%A0.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/919e532829bcfb4806c88cc8470f02efb2e01f9036a2007b68c8f3cc318ca55c.jpg" alt="蛊真人(人祖传)" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;">起点中文网</div><div style="color: #007acc; font-style: italic;">蛊真人 著 排版制作 浅汣</div><div style="color: #888;">2026</div></td></tr></table>]]></description>
+<link>https://tw.z-library.website/book/eDbRwwA4DM/%E8%9B%8A%E7%9C%9F%E4%BA%BA%E4%BA%BA%E7%A5%96%E4%BC%A0.html</link>
+<guid isPermaLink="false">zlibrary-caae8ab081a552f4</guid>
+<pubDate>Sun, 13 Dec 2026 16:03:29 +0000</pubDate>
+</item>
+<item>
+<title>统编教材高中语文作文教学(第一版)</title>
+<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.z-library.website/book/NDRz33wjDd/%E7%BB%9F%E7%BC%96%E6%95%99%E6%9D%90%E9%AB%98%E4%B8%AD%E8%AF%AD%E6%96%87%E4%BD%9C%E6%96%87%E6%95%99%E5%AD%A6%E7%AC%AC%E4%B8%80%E7%89%88.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/02f142f7519dc4571977ebbf28d9132ad9248886ffb430e32f9175a08e384cdb.jpg" alt="统编教材高中语文作文教学(第一版)" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;"></div><div style="color: #007acc; font-style: italic;">高勇 主编(罗湖区高勇名师工作室)</div><div style="color: #888;"></div></td></tr></table>]]></description>
+<link>https://tw.z-library.website/book/NDRz33wjDd/%E7%BB%9F%E7%BC%96%E6%95%99%E6%9D%90%E9%AB%98%E4%B8%AD%E8%AF%AD%E6%96%87%E4%BD%9C%E6%96%87%E6%95%99%E5%AD%A6%E7%AC%AC%E4%B8%80%E7%89%88.html</link>
+<guid isPermaLink="false">zlibrary-29bdf13fcea6ed10</guid>
+<pubDate>Sun, 13 Dec 2026 16:03:28 +0000</pubDate>
+</item>
+<item>
+<title>1966-1976 回首“文革”(下册): 中国十年“文革”分析与反思</title>
+<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.z-library.website/book/XZpVJJ3yrK/19661976-%E5%9B%9E%E9%A6%96%E6%96%87%E9%9D%A9%E4%B8%8B%E5%86%8C-%E4%B8%AD%E5%9B%BD%E5%8D%81%E5%B9%B4%E6%96%87%E9%9D%A9%E5%88%86%E6%9E%90%E4%B8%8E%E5%8F%8D%E6%80%9D.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/c5d2a58adf7365584b7130ba1437550df8955bc11f97d092ac0c7fe09e8160e6.jpg" alt="1966-1976 回首“文革”(下册): 中国十年“文革”分析与反思" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;">中共党史出版社</div><div style="color: #007acc; font-style: italic;">Unknown</div><div style="color: #888;">1999</div></td></tr></table>]]></description>
+<link>https://tw.z-library.website/book/XZpVJJ3yrK/19661976-%E5%9B%9E%E9%A6%96%E6%96%87%E9%9D%A9%E4%B8%8B%E5%86%8C-%E4%B8%AD%E5%9B%BD%E5%8D%81%E5%B9%B4%E6%96%87%E9%9D%A9%E5%88%86%E6%9E%90%E4%B8%8E%E5%8F%8D%E6%80%9D.html</link>
+<guid isPermaLink="false">zlibrary-31443e5c073c87a8</guid>
+<pubDate>Sun, 13 Dec 2026 16:03:27 +0000</pubDate>
+</item>
+<item>
+<title>眼前[精排][通用版]</title>
+<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.z-library.website/book/xZlo552N6e/%E7%9C%BC%E5%89%8D%E7%B2%BE%E6%8E%92%E9%80%9A%E7%94%A8%E7%89%88.html rel="noopener noreferrer" target="_blank" ><img src="https://s3proxy-alp2-covers.cdn-zlib.sk/covers100/collections/userbooks/5c7005209a47b8cf615f13412612b800203e32d6727c3bea4fe47924576078d7.jpg" alt="眼前[精排][通用版]" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;"><div style="color: #333;"></div><div style="color: #007acc; font-style: italic;">不问三九</div><div style="color: #888;"></div></td></tr></table>]]></description>
+<link>https://tw.z-library.website/book/xZlo552N6e/%E7%9C%BC%E5%89%8D%E7%B2%BE%E6%8E%92%E9%80%9A%E7%94%A8%E7%89%88.html</link>
+<guid isPermaLink="false">zlibrary-24b3b0b14b1c394f</guid>
+<pubDate>Sun, 13 Dec 2026 16:03:26 +0000</pubDate>
+</item>
 <item>
 <title>🟢 20:03 2026.12.13｜新增 38 本書籍</title>
 <description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.z-lib.gd/s/?languages[]=traditional+chinese&languages[]=chinese&extensions[]=EPUB&order=date rel="noopener noreferrer" target="_blank" ><img src="https://raw.githubusercontent.com/watchingeye2K/RSS/main/zlibrary/favicon.png" alt="Z-Library" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;">檢查時間：2026-12-13 20:03:26（UTC+8）<br>
