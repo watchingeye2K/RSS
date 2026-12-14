@@ -4,12 +4,42 @@
 <title>Z-Library</title>
 <link>https://tw.z-library.website</link>
 <description>from 2025.03.29</description>
-<lastBuildDate>Mon, 14 Dec 2026 12:03:51 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 16:10:01 +0000</lastBuildDate>
 <image>
 <url>https://raw.githubusercontent.com/watchingeye2K/RSS/main/zlibrary/favicon.png</url>
 <title>Z-Library</title>
 <link>https://tw.z-library.website</link>
 </image>
+<item>
+<title>🔴 00:03 2026.12.15｜執行異常：所有候補網域（共 13 組：https://tw.z-library.website, https://tw.1lib.sk, https://tw.z-lib.sk, https://tw.z-library.sk, https://tw.z-library.im, https://tw.z-library.ec, https://tw.z-library.ms, https://tw.z-lib.fm, https://tw.zlib.bz, https://tw.z-lib.gd, https://tw.z-lib.by, https://tw.z-lib.gl, https://tw.z-library.qa）都失敗</title>
+<description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.z-library.website/s/?languages[]=traditional+chinese&languages[]=chinese&extensions[]=EPUB&order=date rel="noopener noreferrer" target="_blank" ><img src="https://raw.githubusercontent.com/watchingeye2K/RSS/main/zlibrary/favicon.png" alt="Z-Library" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;">檢查時間：2026-12-15 00:03:26（UTC+8）<br>
+【摘要】執行失敗（所有候補網域皆失敗）<br>
+<br>
+【候補網域測試紀錄】<br>
+✗ https://tw.z-library.website → 失敗（html_length=110028、未比對到已知防護頁面特徵字串，原因不明）<br>
+✗ https://tw.1lib.sk → 失敗（html_length=108658、未比對到已知防護頁面特徵字串，原因不明）<br>
+✗ https://tw.z-lib.sk → 失敗（html_length=108751、未比對到已知防護頁面特徵字串，原因不明）<br>
+✗ https://tw.z-library.sk → 失敗（html_length=109115、未比對到已知防護頁面特徵字串，原因不明）<br>
+✗ https://tw.z-library.im → 失敗（html_length=109096、未比對到已知防護頁面特徵字串，原因不明）<br>
+✗ https://tw.z-library.ec → 失敗（html_length=110893、未比對到已知防護頁面特徵字串，原因不明）<br>
+✗ https://tw.z-library.ms → 失敗（html_length=110893、未比對到已知防護頁面特徵字串，原因不明）<br>
+✗ https://tw.z-lib.fm → 失敗（html_length=108751、未比對到已知防護頁面特徵字串，原因不明）<br>
+✗ https://tw.zlib.bz → 失敗（html_length=108639、未比對到已知防護頁面特徵字串，原因不明）<br>
+✗ https://tw.z-lib.gd → 失敗（html_length=108751、未比對到已知防護頁面特徵字串，原因不明）<br>
+✗ https://tw.z-lib.by → 失敗（html_length=109191、未比對到已知防護頁面特徵字串，原因不明）<br>
+✗ https://tw.z-lib.gl → 失敗（html_length=108751、未比對到已知防護頁面特徵字串，原因不明）<br>
+✗ https://tw.z-library.qa → 失敗（html_length=109123、未比對到已知防護頁面特徵字串，原因不明）<br>
+<br>
+【嘗試紀錄】<br>
+（本次未進行任何抓取嘗試）<br>
+<br>
+【失敗原因】所有候補網域（共 13 組：https://tw.z-library.website, https://tw.1lib.sk, https://tw.z-lib.sk, https://tw.z-library.sk, https://tw.z-library.im, https://tw.z-library.ec, https://tw.z-library.ms, https://tw.z-lib.fm, https://tw.zlib.bz, https://tw.z-lib.gd, https://tw.z-lib.by, https://tw.z-lib.gl, https://tw.z-library.qa）都失敗<br>
+<br>
+【診斷】詳見上方【候補網域測試紀錄】</td></tr></table>]]></description>
+<link>https://tw.z-library.website/s/?languages[]=traditional+chinese&amp;languages[]=chinese&amp;extensions[]=EPUB&amp;order=date</link>
+<guid isPermaLink="false">zlibrary-7d77dddc44075e82</guid>
+<pubDate>Mon, 14 Dec 2026 16:03:27 +0000</pubDate>
+</item>
 <item>
 <title>🟢 20:03 2026.12.14｜新增 43 本書籍</title>
 <description><![CDATA[<table style="border: none; border-collapse: collapse; width: 100%;"><tr><td style="border: none; padding-right: 20px; vertical-align: top;"><a href=https://tw.z-library.website/s/?languages[]=traditional+chinese&languages[]=chinese&extensions[]=EPUB&order=date rel="noopener noreferrer" target="_blank" ><img src="https://raw.githubusercontent.com/watchingeye2K/RSS/main/zlibrary/favicon.png" alt="Z-Library" style="width: 100px; border: none; outline: none; box-shadow: none;"></a></td><td style="border: none; vertical-align: top;">檢查時間：2026-12-14 20:03:25（UTC+8）<br>
