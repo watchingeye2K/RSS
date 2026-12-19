@@ -4,12 +4,22 @@
     <title>JA_VDB_Actor_Refresh</title>
     <link>https://javdb.com/</link>
     <description>JavDB 演員資料定期整理的執行回報</description>
-    <lastBuildDate>Fri, 18 Dec 2026 04:03:23 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 04:03:20 +0000</lastBuildDate>
     <image>
       <url>https://javdb.com/favicon-32x32.png</url>
       <title>JA_VDB_Actor_Refresh</title>
       <link>https://javdb.com/</link>
     </image>
+    <item>
+      <title>🟢 演員整理正常 | 檢查 5 位，皆無須更新</title>
+      <link>https://javdb.com/</link>
+      <description><![CDATA[執行時間：2026-12-19 12:03 台北時間<br>
+合併模式：append_only<br>
+本次排入：5 位<br>
+檢查過、無須更新（5 位）：<a href="https://javdb.com/actors/QVk2G">安堂はるの（排除）</a>、<a href="https://javdb.com/actors/bAAa">乙愛麗絲（排除）</a>、<a href="https://javdb.com/actors/RYRp">愛乃なみ</a>、<a href="https://javdb.com/actors/YyOB">愛乃なみ</a>、<a href="https://javdb.com/actors/8BDW">山岸逢花</a>]]></description>
+      <guid isPermaLink="false">urn:javdb:actor-refresh:2026-12-19T04:03:10.098440+00:00</guid>
+      <pubDate>Sat, 19 Dec 2026 04:03:10 +0000</pubDate>
+    </item>
     <item>
       <title>🟢 演員整理正常 | 檢查 5 位，皆無須更新</title>
       <link>https://javdb.com/</link>
@@ -159,16 +169,6 @@
 檢查過、無須更新（5 位）：<a href="https://javdb.com/actors/44Z6">小川桃果</a>、<a href="https://javdb.com/actors/0YZq">白石茉莉奈</a>、<a href="https://javdb.com/actors/bvWB">櫻空桃</a>、<a href="https://javdb.com/actors/A0Qy">森澤佳奈</a>、<a href="https://javdb.com/actors/90wR">天音真比奈</a>]]></description>
       <guid isPermaLink="false">urn:javdb:actor-refresh:2026-12-06T04:03:06.641190+00:00</guid>
       <pubDate>Sun, 06 Dec 2026 04:03:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>🟢 演員整理正常 | 檢查 5 位，皆無須更新</title>
-      <link>https://javdb.com/</link>
-      <description><![CDATA[執行時間：2026-12-05 12:03 台北時間<br>
-合併模式：append_only<br>
-本次排入：5 位<br>
-檢查過、無須更新（5 位）：<a href="https://javdb.com/actors/Y8Mx">古川伊織</a>、<a href="https://javdb.com/actors/meK9R">朝陽惠麻</a>、<a href="https://javdb.com/actors/ZOM6">佐佐木明希</a>、<a href="https://javdb.com/actors/pPQq">由愛可奈</a>、<a href="https://javdb.com/actors/2aaPZ">吉永好美</a>]]></description>
-      <guid isPermaLink="false">urn:javdb:actor-refresh:2026-12-05T04:03:06.513996+00:00</guid>
-      <pubDate>Sat, 05 Dec 2026 04:03:06 +0000</pubDate>
     </item>
   </channel>
 </rss>
