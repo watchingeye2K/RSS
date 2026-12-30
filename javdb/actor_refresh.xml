@@ -4,12 +4,26 @@
     <title>JA_VDB_Actor_Refresh</title>
     <link>https://javdb.com/</link>
     <description>JavDB 演員資料定期整理的執行回報</description>
-    <lastBuildDate>Tue, 29 Dec 2026 04:03:23 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 04:03:24 +0000</lastBuildDate>
     <image>
       <url>https://javdb.com/favicon-32x32.png</url>
       <title>JA_VDB_Actor_Refresh</title>
       <link>https://javdb.com/</link>
     </image>
+    <item>
+      <title>🟡 演員整理完成（過程有狀況）| 成功 2 位、沒處理到 3 位</title>
+      <link>https://javdb.com/</link>
+      <description><![CDATA[執行時間：2026-12-30 12:03 台北時間<br>
+合併模式：append_only<br>
+本次排入：5 位<br>
+檢查過、無須更新（2 位）：<a href="https://javdb.com/actors/2aaPZ">吉永好美</a>、<a href="https://javdb.com/actors/44Z6">小川桃果</a><br>
+沒處理到，下次會再試（3 位）：<br>
+　<a href="https://javdb.com/actors/Nw7Dx">今井夏帆</a>：需要登入，本次放棄<br>
+　<a href="https://javdb.com/actors/X9ne">水野朝陽</a>：需要登入，本次放棄<br>
+　<a href="https://javdb.com/actors/MDK7">井上遥香</a>：需要登入，本次放棄]]></description>
+      <guid isPermaLink="false">urn:javdb:actor-refresh:2026-12-30T04:03:13.403177+00:00</guid>
+      <pubDate>Wed, 30 Dec 2026 04:03:13 +0000</pubDate>
+    </item>
     <item>
       <title>🟡 演員整理完成（過程有狀況）| 成功 2 位、沒處理到 3 位</title>
       <link>https://javdb.com/</link>
@@ -159,21 +173,6 @@
 　<a href="https://javdb.com/actors/YW7z">西田那津</a>：需要登入，本次放棄]]></description>
       <guid isPermaLink="false">urn:javdb:actor-refresh:2026-12-17T04:03:06.429765+00:00</guid>
       <pubDate>Thu, 17 Dec 2026 04:03:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>🟡 演員整理完成（過程有狀況）| 成功 1 位、沒處理到 4 位</title>
-      <link>https://javdb.com/</link>
-      <description><![CDATA[執行時間：2026-12-16 12:03 台北時間<br>
-合併模式：append_only<br>
-本次排入：5 位<br>
-檢查過、無須更新（1 位）：<a href="https://javdb.com/actors/QVvaq">與田櫻</a><br>
-沒處理到，下次會再試（4 位）：<br>
-　<a href="https://javdb.com/actors/888O">小川桃果</a>：需要登入，本次放棄<br>
-　<a href="https://javdb.com/actors/RdAZp">末広純</a>：需要登入，本次放棄<br>
-　<a href="https://javdb.com/actors/z0GW">AIKA</a>：需要登入，本次放棄<br>
-　<a href="https://javdb.com/actors/YW7z">西田那津</a>：需要登入，本次放棄]]></description>
-      <guid isPermaLink="false">urn:javdb:actor-refresh:2026-12-16T04:03:15.297369+00:00</guid>
-      <pubDate>Wed, 16 Dec 2026 04:03:15 +0000</pubDate>
     </item>
   </channel>
 </rss>
