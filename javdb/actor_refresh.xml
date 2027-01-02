@@ -4,12 +4,22 @@
     <title>JA_VDB_Actor_Refresh</title>
     <link>https://javdb.com/</link>
     <description>JavDB 演員資料定期整理的執行回報</description>
-    <lastBuildDate>Fri, 01 Jan 2027 04:03:26 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:03:15 +0000</lastBuildDate>
     <image>
       <url>https://javdb.com/favicon-32x32.png</url>
       <title>JA_VDB_Actor_Refresh</title>
       <link>https://javdb.com/</link>
     </image>
+    <item>
+      <title>🟢 演員整理正常 | 檢查 5 位，皆無須更新</title>
+      <link>https://javdb.com/</link>
+      <description><![CDATA[執行時間：2027-01-02 12:03 台北時間<br>
+合併模式：append_only<br>
+本次排入：5 位<br>
+檢查過、無須更新（5 位）：<a href="https://javdb.com/actors/Zak6">永野司</a>、<a href="https://javdb.com/actors/2b4m">前田桃杏</a>、<a href="https://javdb.com/actors/KrE7">幸田ユマ</a>、<a href="https://javdb.com/actors/0dKX">桃乃木香奈</a>、<a href="https://javdb.com/actors/W1AXR">清宮仁愛</a>]]></description>
+      <guid isPermaLink="false">urn:javdb:actor-refresh:2027-01-02T04:03:05.302663+00:00</guid>
+      <pubDate>Sat, 02 Jan 2027 04:03:05 +0000</pubDate>
+    </item>
     <item>
       <title>🟢 演員整理正常 | 檢查 5 位，皆無須更新</title>
       <link>https://javdb.com/</link>
@@ -158,16 +168,6 @@
 檢查過、無須更新（5 位）：<a href="https://javdb.com/actors/rD3r">新井愛麗</a>、<a href="https://javdb.com/actors/Bxw4">永井瑪麗亞</a>、<a href="https://javdb.com/actors/1KBW">JULIA（排除）</a>、<a href="https://javdb.com/actors/0Bw3">吉根柚莉愛（排除）</a>、<a href="https://javdb.com/actors/Bxma">松ゆきの（排除）</a>]]></description>
       <guid isPermaLink="false">urn:javdb:actor-refresh:2026-12-20T04:03:14.388638+00:00</guid>
       <pubDate>Sun, 20 Dec 2026 04:03:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>🟢 演員整理正常 | 檢查 5 位，皆無須更新</title>
-      <link>https://javdb.com/</link>
-      <description><![CDATA[執行時間：2026-12-19 12:03 台北時間<br>
-合併模式：append_only<br>
-本次排入：5 位<br>
-檢查過、無須更新（5 位）：<a href="https://javdb.com/actors/QVk2G">安堂はるの（排除）</a>、<a href="https://javdb.com/actors/bAAa">乙愛麗絲（排除）</a>、<a href="https://javdb.com/actors/RYRp">愛乃なみ</a>、<a href="https://javdb.com/actors/YyOB">愛乃なみ</a>、<a href="https://javdb.com/actors/8BDW">山岸逢花</a>]]></description>
-      <guid isPermaLink="false">urn:javdb:actor-refresh:2026-12-19T04:03:10.098440+00:00</guid>
-      <pubDate>Sat, 19 Dec 2026 04:03:10 +0000</pubDate>
     </item>
   </channel>
 </rss>
